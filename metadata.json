@@ -1,0 +1,6 @@
+{
+  "name": "Vizag Cyber-Grid 0891",
+  "description": "An offline local RAG intelligence system grounded in Visakhapatnam city planning, featuring automated pure-electric transit grids, digital e-Rupee red envelope incentives, and a responsive citizen complaints tracking registry dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
